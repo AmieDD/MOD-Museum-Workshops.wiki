@@ -1,5 +1,5 @@
 # Workshop #1 - Learn To Solder Things!
-
+![AmieDD Workshop 1 Learn to Solder](https://github.com/AmieDD/MOD-Museum-Workshops/blob/master/Images/Workshop1.png)
 
 Heat up your school holidays with an intro to soldering workshop. This is no ordinary "how-to" workshop! This one is themed Space Junk with Amie DD as your creative electronics leader who will walk you through the basics of soldering and assist you to make your own electronic badge.
 
